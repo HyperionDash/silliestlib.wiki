@@ -1,5 +1,5 @@
 # How to add SilliestLib to your projects
-NOTE: the project is not currently published on modrinth, and so this example will not work at the moment, please use the `files` implementation to add the mod to your project instead of `implementation`
+NOTE: the project is not currently published on modrinth, and so this example will not work at the moment, please use `implementation files()` to add the mod to your project instead of the plain `implementation`
 
 ## build.gradle
 we start in your build.gradle, where you add this as your repositories block
