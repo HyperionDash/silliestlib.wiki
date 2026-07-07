@@ -9,7 +9,6 @@ repositories {
                 url = "https://api.modrinth.com/maven"
             }
         }
-        // forRepositories(fg.repository) // Uncomment when using ForgeGradle
         filter {
             includeGroup "maven.modrinth"
         }
@@ -19,6 +18,7 @@ repositories {
 then, in dependencies block, you add this
 ```
 dependencies {
+    //SilliestLib
     implementation "maven.modrinth:DfBoWxnI:5tyFcZan"
 }
 ```
