@@ -32,3 +32,11 @@ in your gradle.properties, you now need to add the mod version, this changes wit
 silliestlib_version=5tyFcZan
 ```
 this is technically optional and can replace `${project.silliestlib_version}` in the build.gradle instead of being here, but is cleaner to do here
+
+## fabric.mod.json
+to make sure people can debug issues when SilliestLib is missing, remember to add the mod into the dependencies block, due to my versioning scheme not matching the semantic version format, make sure you have to version as `*` or it wont work :p
+```
+	"depends": {
+		"silliestlib": "*"
+	}
+```
