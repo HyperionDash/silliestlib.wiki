@@ -19,6 +19,13 @@ then, in dependencies block, you add this
 ```
 dependencies {
     //SilliestLib
-    implementation "maven.modrinth:DfBoWxnI:5tyFcZan"
+    implementation "maven.modrinth:silliestlib:${project.silliestlib_version}")
 }
 ```
+
+## gradle.properties
+in your gradle.properties, you now need to add the mod version, this changes with every update to the mod, so make sure to change it to update SilliestLib
+```
+appleskin_version=5tyFcZan
+```
+this is technically optional and can replace `${project.silliestlib_version}` in the build.gradle, but is cleaner to do here
