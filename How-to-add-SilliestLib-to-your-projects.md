@@ -18,7 +18,7 @@ repositories {
 then, in dependencies block, you add this
 ```
 dependencies {
-    //SilliestLib
+    // SilliestLib
     implementation "maven.modrinth:silliestlib:${project.silliestlib_version}")
 }
 ```
