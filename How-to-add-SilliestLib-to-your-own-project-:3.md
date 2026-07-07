@@ -28,4 +28,4 @@ in your gradle.properties, you now need to add the mod version, this changes wit
 ```
 appleskin_version=5tyFcZan
 ```
-this is technically optional and can replace `${project.silliestlib_version}` in the build.gradle, but is cleaner to do here
+this is technically optional and can replace `${project.silliestlib_version}` in the build.gradle instead of being here, but is cleaner to do here
