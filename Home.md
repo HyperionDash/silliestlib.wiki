@@ -36,7 +36,7 @@ this is technically optional and can replace `${project.silliestlib_version}` in
 ## fabric.mod.json
 to make sure people can debug issues when SilliestLib is missing, remember to add the mod into the dependencies block, due to my versioning scheme not matching the semantic version format, make sure you have to version as `*` or it wont work :p
 ```
-	"depends": {
-		"silliestlib": "*"
-	}
+"depends": {
+	"silliestlib": "*"
+}
 ```
