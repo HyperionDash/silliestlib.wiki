@@ -26,6 +26,6 @@ dependencies {
 ## gradle.properties
 in your gradle.properties, you now need to add the mod version, this changes with every update to the mod, so make sure to change it to update SilliestLib
 ```
-appleskin_version=5tyFcZan
+silliestlib_version=5tyFcZan
 ```
 this is technically optional and can replace `${project.silliestlib_version}` in the build.gradle instead of being here, but is cleaner to do here
