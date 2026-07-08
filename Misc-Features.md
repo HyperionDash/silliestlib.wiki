@@ -1,4 +1,6 @@
 ## Compat Blocks/Items
+NOTE: compat Blocks/Items are unstable, i haven't had the time to test if every single one works, if you find issues or need me to add more Compat Blocks/Items for vanilla classes, please make an issue report on the github page
+
 one of the few misc features added by SilliestLib is the compat Blocks and Items, classes exist for all the existing vanilla classes i thought would be useful, mostly wood type blocks, tool items and other classes, using these is quite simple and an example is shown here.
 ```java
 Item COMPAT_ITEM = regItem(TestItemIds.TEST_ITEM, properties -> new CompatItem("mod_id", properties));
