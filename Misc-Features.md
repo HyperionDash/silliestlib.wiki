@@ -8,7 +8,7 @@ Item COMPAT_ITEM = regItem(TestItemIds.TEST_ITEM, properties -> new CompatItem("
 `"mod_id"`, found in the above example, is then replaced with the id of the mod that should be loaded in order for the Block/Item to be enabled, the rest works like you would register a normal Block or Item, for CompatBlocks, BlockItems must be registered seperately and use CompatBlockItems
 
 ## Adding your own compat Blocks/Items
-adding your own comapt Blocks/Items isn't that hard, an example of the base CompatBlock and CompatItem is shown here.
+Adding your own comapt Blocks/Items isn't that hard, an example of the base CompatBlock and CompatItem is shown here.
 ```java
 public class CompatBlock extends Block {
     public final List<String> MODIDS;
@@ -40,7 +40,7 @@ public class CompatItem extends Item {
 Simply make the class extend the Item/Block class you wish to add a compat version for, and make sure to update the super so that it works
 
 ## Double handed weapons
-the only thing that's actually registered by SilliestLib is the Double handed component, that when added to an item makes the players armPose to visually appear like you are holding the item with both hands when held
+The only thing that's actually registered by SilliestLib is the Double handed component, that when added to an item makes the players armPose to visually appear like you are holding the item with both hands when held
 
 ## Custom wall models
-some template models included in SilliestLib are the custom wall models, these function similar to the vanilla wall models, with the addition of a separate top texture
+Some template models included in SilliestLib are the custom wall models, these function similar to the vanilla wall models, with the addition of a separate top texture
