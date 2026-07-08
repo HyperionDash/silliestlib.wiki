@@ -3,7 +3,7 @@ one of the few misc features added by SilliestLib is the compat Blocks and Items
 ```
     Item COMPAT_ITEM = regItem(TestItemIds.TEST_ITEM, properties -> new CompatItem("mod_id", properties));
 ```
-`"mod_id"`, found in the above example, is then replaced with the id of the mod that should be loaded in order for the Block/Item to be enabled, the rest works like you would register a normal Block or Item
+`"mod_id"`, found in the above example, is then replaced with the id of the mod that should be loaded in order for the Block/Item to be enabled, the rest works like you would register a normal Block or Item, for CompatBlocks, BlockItems must be registered seperately and use CompatBlockItems
 
 ## Adding your own compat Blocks/Items
 adding your own comapt Blocks/Items isn't that hard, an example of the base CompatBlock and CompatItem is shown here.
