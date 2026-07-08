@@ -10,6 +10,13 @@ Item COMPAT_ITEM = regItem(TestItemIds.TEST_ITEM, properties -> new CompatItem("
 ## Adding your own compat Blocks/Items
 Adding your own comapt Blocks/Items isn't that hard, an example of the base CompatBlock and CompatItem is shown here.
 ```java
+import net.hyper.silliestlib.SilliestLib;
+import net.minecraft.world.flag.FeatureFlagSet;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+
+import java.util.List;
+
 public class CompatBlock extends Block {
     public final List<String> MODIDS;
     public CompatBlock(String modId, BlockBehaviour.Properties properties) {
@@ -24,6 +31,12 @@ public class CompatBlock extends Block {
 }
 ```
 ```java
+import net.hyper.silliestlib.SilliestLib;
+import net.minecraft.world.flag.FeatureFlagSet;
+import net.minecraft.world.item.Item;
+
+import java.util.List;
+
 public class CompatItem extends Item {
     public final List<String> MODIDS;
     public CompatItem(String modId, Item.Properties properties) {
