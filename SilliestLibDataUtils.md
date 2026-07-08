@@ -1,4 +1,4 @@
-## Standalone block model
+## Standalone block models
 These are standalone versions of models from the BlockFamilyProvider, rarely useful outside of specific circumstances, but i decided to include it anyways, all of the standalone block models have similar formatting in your ModelProvider Datagen.
 ```java
 SilliestLibDataUtils.createStandaloneSlab(ExampleBlocks.EXAMPLE_SLAB, Blocks.EXAMPLE, blockModelGenerators);
