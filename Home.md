@@ -40,3 +40,10 @@ to make sure people can debug issues when SilliestLib is missing, remember to ad
 	"silliestlib": "*"
 }
 ```
+
+## Your ModInitializer
+before you can start any modding, in the `onInitialize()` method of your ModInitializer you have to add one simple line.
+```
+init(MOD_ID);
+```
+alternatively, `MOD_ID` can be replaced with either a string of your modId or a call to where you store your modId
