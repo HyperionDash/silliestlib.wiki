@@ -11,8 +11,8 @@ import static net.hyper.silliestlib.utils.SilliestLibDataUtils.*;
 createStandaloneSlab(ExampleBlocks.EXAMPLE_SLAB, Blocks.EXAMPLE, blockModelGenerators);
 ```
 
-## TrivialCubeWithItemModel
-the `createTrivialCube()` method no longer generates an item model, so ive added a method that does the same, while generating a simple item model.
+## createTrivialCubeWithItemModel
+The `createTrivialCube()` method no longer generates an item model, so ive added a method that does the same, while generating a simple item model.
 ```java
 createTrivialCubeWithItemModel(ExampleBlocks.EXAMPLE, blockModelGenerators);
 ```
