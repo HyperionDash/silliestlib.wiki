@@ -27,7 +27,7 @@ dependencies {
 ## gradle.properties
 In your gradle.properties, you now need to add the mod version, this changes with every update to the mod, so make sure to change it to update SilliestLib.
 ```properties
-silliestlib_version=5C7uJjvj
+silliestlib_version=WbsOyYkv
 ```
 This is technically optional and can replace `${project.silliestlib_version}` in the build.gradle instead of being here, but is cleaner to do here.
 
