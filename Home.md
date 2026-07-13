@@ -42,6 +42,6 @@ To make sure people can debug issues when SilliestLib is missing, remember to ad
 ## Your ModInitializer
 Before you can start any modding, in the `onInitialize()` method of your ModInitializer you have to add one simple line.
 ```java
-init(MOD_ID);
+SilliestLib.init(MOD_ID);
 ```
 Alternatively, `MOD_ID` can be replaced with either a string of your modId or a call to where you store your modId.
