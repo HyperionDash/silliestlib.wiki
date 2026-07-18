@@ -38,6 +38,7 @@ To make sure people can debug issues when SilliestLib is missing, remember to ad
 	"silliestlib": "*"
 }
 ```
+Before you move onto modding, remember to reload your gradle changes to actually import SilliestLib into your project.
 
 ## Your ModInitializer
 Before you can start any modding, in the `onInitialize()` method of your ModInitializer you have to add one simple line.
